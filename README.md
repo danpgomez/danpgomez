@@ -9,7 +9,7 @@ I'm a frontend developer who spent 13 years at Squarespace in test automation an
 | Project | What it is | Built with |
 |---|---|---|
 | [Time Circuits](https://timecircuits.netlify.app/) · [code](https://github.com/danpgomez/time-circuits) | A movie watchlist builder using the TMDB API | React, REST API, semantic HTML |
-| [Wine Shop](https://danielswineshop.netlify.app/) · [code](https://github.com/danpgomez/ecommerce-starter) | A single-page store with a cart sidebar and live quantity updates | React, Parcel, CSS Flexbox, accessible markup |
+| [Wine Shop](https://danielswineshop.netlify.app/) · [code](https://github.com/danpgomez/ecommerce-starter) | A single-page store with a cart sidebar and live quantity updates | React, TypeScript, Parcel, CSS Flexbox, accessible markup |
 | [QuickFit](https://quickfit-workout-builder.netlify.app/) · [code](https://github.com/danpgomez/quickfit) | A mobile-friendly workout builder with demo GIFs | JavaScript, public APIs |
 | [You Have My Quote](https://github.com/danpgomez/you-have-my-quote) | A Lord of the Rings quote generator | Vanilla JavaScript, HTML, CSS |
 
